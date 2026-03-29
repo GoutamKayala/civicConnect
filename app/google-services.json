@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545391566867",
+    "project_id": "civicconnect-9017f",
+    "storage_bucket": "civicconnect-9017f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545391566867:android:e76d208b17d3cf20a55fe6",
+        "android_client_info": {
+          "package_name": "com.example.civicconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAe41XwW2Bv885MbGXT7iQ_UX6e_9mTVrA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

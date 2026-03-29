@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">CivicConnect</string>
+    <string name="login">Login</string>
+    <string name="signup">Signup</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="select_role">Select Role</string>
+    <string name="area_district">Area / District</string>
+    <string name="create_account">Create Account</string>
+    <string name="dont_have_account">Don\'t have an account? Signup</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="welcome_user">Welcome, User</string>
+    <string name="logout">Logout</string>
+    <string name="report_issue">Report Issue</string>
+    <string name="capture_image">Capture Image</string>
+    <string name="description_hint">Description of the issue</string>
+    <string name="fetching_location">Fetching location...</string>
+    <string name="submit_complaint">Submit Complaint</string>
+    <string name="officer_dashboard">Officer Dashboard</string>
+    <string name="commissioner_dashboard">Commissioner Dashboard</string>
+    <string name="area_loading">Area: Loading...</string>
+    <string name="complaint_details">Complaint Details</string>
+    <string name="status_label">Status:</string>
+    <string name="description_label">Description:</string>
+    <string name="location_address_label">Location Address:</string>
+    <string name="update_status">Update Status</string>
+    <string name="set_wip">Set to Work in Progress</string>
+    <string name="set_completed">Set to Completed</string>
+    <string name="total">Total</string>
+    <string name="pending">Pending</string>
+    <string name="completed">Completed</string>
+</resources>
